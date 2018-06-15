@@ -19,7 +19,21 @@ make sure to type `y` and hit `ENTER`
 ***
 
 ### Step 5: Install Packages to a Virtual Environment
-`conda install -n [yourenviname] [package]`
+**Method A**
+`conda install -n [yourenviname] [package]`  
+
+**Method B**
+This may not always work, so try:  
+`conda config --add channels conda-forge`    
+`conda install [package]` 
+
+**Method C**
+Lastly, if the first two did not work:  
+`conda install pip`  
+
+`/anaconda/envs/[yourenviname]/bin/pip install [package]`  
+or  
+`/anaconda3/envs/[yourenviname]/bin/pip install [package]`
 ***
 
 ### Step 6: Deactivating Your Virtual Environment
