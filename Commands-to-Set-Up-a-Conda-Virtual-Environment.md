@@ -31,9 +31,9 @@ This may not always work, so try:
 Lastly, if the first two did not work:  
 `conda install pip`  
 
-`/anaconda/envs/[yourenviname]/bin/pip install [package]`  
+`anaconda/envs/[yourenviname]/bin/pip install [package]`  
 or  
-`/anaconda3/envs/[yourenviname]/bin/pip install [package]`
+`anaconda3/envs/[yourenviname]/bin/pip install [package]`
 ***
 
 ### Step 6: Deactivating Your Virtual Environment
