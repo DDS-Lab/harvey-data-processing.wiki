@@ -7,3 +7,6 @@ or
 `anaconda/envs/[yourenviname]/bin/pip install gluoncv`  
 or  
 `anaconda3/envs/[yourenviname]/bin/pip install gluoncv`  
+
+### Update:
+Something's broken with the code, so avoid it for now. gluoncv.loss seems to be missing and cannot be run without it.
